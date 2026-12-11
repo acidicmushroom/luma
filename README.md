@@ -1,3 +1,3 @@
 # Luma
-A small desktop music player built with React Electron
+A small desktop music player built with React and Electron
 
